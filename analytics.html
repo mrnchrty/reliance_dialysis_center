@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Analytics | Reliance Dialysis Center</title><link rel="stylesheet" href="css/admin.css"></head>
+<body>
+  <aside class="sidebar"><div class="brand"><div class="brand-mark">R</div><div><strong>RELIANCE</strong><small>DIALYSIS CENTER</small></div></div><div class="nav-label">MAIN MENU</div><a class="nav-link" href="dashboard.html">▦ <span>Dashboard</span></a><a class="nav-link active" href="analytics.html">▤ <span>Analytics &amp; Reports</span></a><div class="sidebar-bottom"><div class="admin-avatar">A</div><div><strong>Administrator</strong><small>System Admin</small></div></div></aside>
+  <main class="main"><header class="topbar"><div><span class="eyebrow">ADMINISTRATION / ANALYSIS</span><h1>Analytics</h1></div><div class="profile-pill">A <span>Administrator</span></div></header>
+    <section class="intro-row"><div><h2>Explore Operational Analytics</h2><p>Select one category to examine its descriptive findings and prescriptive recommendations.</p></div></section>
+
+    <section class="panel selector-panel combined-tabs">
+      <div class="tab-row">
+        <button class="tab-button active" id="analyticsTab" type="button">Analytics</button>
+        <button class="tab-button" id="reportsTab" type="button">Reports</button>
+      </div>
+    </section>
+    <section id="analyticsView">
+    <section class="panel selector-panel"><label for="categorySelect">ANALYTICS CATEGORY</label><select id="categorySelect" class="select-control"><option value="4.1">4.1 – Monthly Appointment Trends and Completed Sessions</option><option value="4.2">4.2 – Patient Demographics</option><option value="4.3">4.3 – Patient Attendance, Cancellations, and Missed Appointments</option><option value="4.4">4.4 – Dialysis Machine Utilization and Availability</option><option value="4.5">4.5 – Recurring Treatment Schedules and Appointment Demand</option></select><div class="filter-row" id="filterRow"><div class="filter-item"><label for="periodFilter">PERIOD</label><select id="periodFilter" class="select-control"><option>Monthly</option><option>Weekly</option><option>Daily</option><option>Yearly</option></select></div><div class="filter-item"><label for="yearFilter">YEAR</label><select id="yearFilter" class="select-control"><option>2026</option><option>2025</option><option>2024</option></select></div><button class="btn btn-light" id="resetFilters">Reset filters</button></div></section>
+    <section class="analytics-heading"><div><span class="eyebrow" id="objectiveNumber">OBJECTIVE 4.1</span><h2 id="categoryTitle">Monthly Appointment Trends and Completed Sessions</h2><p id="categoryDescription">Analyze appointment volume and completed dialysis sessions over time.</p></div><span class="tag">Descriptive + Prescriptive</span></section>
+    <section class="kpi-grid three" id="analyticsKpis"></section>
+    <section class="content-grid" id="analyticsVisuals"></section>
+    <section class="panel recommendation-panel"><div class="panel-heading"><div><span class="eyebrow">PRESCRIPTIVE ANALYTICS</span><h3>Recommendations</h3><p>Suggested actions based on the selected category and filters</p></div><span class="tag recommendation-tag">Decision support</span></div><div id="recommendations"></div></section>
+
+    </section>
+    <section id="reportsView" class="report-view" hidden>
+      <section class="intro-row">
+        <div><h2>Generate Reports</h2><p>Create, preview, download, or print reports using the selected operational data.</p></div>
+      </section>
+      <section class="panel report-controls">
+        <div class="filter-row">
+          <div class="filter-item"><label for="reportType">REPORT CATEGORY</label>
+            <select id="reportType" class="select-control">
+              <option value="appointments">Appointment Trends and Completed Sessions</option>
+              <option value="patients">Patient Demographics</option>
+              <option value="attendance">Patient Attendance</option>
+              <option value="machines">Machine Utilization and Availability</option>
+              <option value="demand">Treatment Schedules and Appointment Demand</option>
+            </select>
+          </div>
+          <div class="filter-item"><label for="reportPeriod">REPORTING PERIOD</label>
+            <select id="reportPeriod" class="select-control">
+              <option>October 2026</option><option>September 2026</option><option>August 2026</option><option>Year 2026</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" id="generateReport" type="button">Generate Report</button>
+        </div>
+      </section>
+      <section class="panel report-preview">
+        <div class="report-header">
+          <div><span class="eyebrow">RELIANCE DIALYSIS CENTER INC.</span><h2 id="reportTitle">Appointment Report</h2><p id="reportSubtitle">Reporting period: October 2026</p></div>
+          <div class="report-logo">R</div>
+        </div>
+        <div id="reportContent"></div>
+        <div class="report-actions">
+          <button class="btn btn-light" id="downloadCsv" type="button">Download CSV</button>
+          <button class="btn btn-primary" id="printReport" type="button">Print Report</button>
+        </div>
+      </section>
+    </section>
+    <footer>Reliance Dialysis Center Inc. · Analytics &amp; Reports</footer>
+
+  </main><script src="js/admin.js"></script><script src="js/analytics.js"></script><script src="js/reports.js"></script><script src="js/analytics-reports-tabs.js"></script>
+</body></html>

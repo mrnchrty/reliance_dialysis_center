@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Reliance Dialysis Center</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">R</div><div><strong>RELIANCE</strong><small>DIALYSIS CENTER</small></div></div>
+    <div class="nav-label">MAIN MENU</div>
+    <a class="nav-link active" href="dashboard.html">▦ <span>Dashboard</span></a>
+    <a class="nav-link" href="analytics.html">▤ <span>Analytics &amp; Reports</span></a>
+    <div class="sidebar-bottom"><div class="admin-avatar">A</div><div><strong>Administrator</strong><small>System Admin</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><span class="eyebrow">ADMINISTRATION</span><h1>Dashboard Overview</h1></div><div class="top-actions"><span class="date-label" id="todayLabel"></span><div class="profile-pill">A <span>Administrator</span></div></div></header>
+    <section class="intro-row"><div><h2>Overall System Performance</h2><p>A summary of the dialysis center's current operations.</p></div><select id="overviewPeriod" class="select-control"><option value="October 2026">October 2026</option><option value="September 2026">September 2026</option><option value="August 2026">August 2026</option><option value="Year 2026">Year 2026</option></select></section>
+    <section class="kpi-grid">
+      <article class="kpi-card"><div class="kpi-top"><span>Registered Patients</span><span class="kpi-icon blue">♙</span></div><strong id="patientsKpi">120</strong><small>Patient profiles in the system</small></article>
+      <article class="kpi-card"><div class="kpi-top"><span>Pending Requests</span><span class="kpi-icon amber">◷</span></div><strong id="pendingKpi">18</strong><small>Awaiting staff review</small></article>
+      <article class="kpi-card"><div class="kpi-top"><span>Completed Sessions</span><span class="kpi-icon green">✚</span></div><strong id="completedKpi">204</strong><small>For selected reporting period</small></article>
+      <article class="kpi-card"><div class="kpi-top"><span>Available Machines</span><span class="kpi-icon red">▣</span></div><strong id="machinesKpi">3 / 4</strong><small>Current equipment availability</small></article>
+    </section>
+    <section class="content-grid">
+      <article class="panel wide"><div class="panel-heading"><div><h3>Appointment Performance</h3><p>Monthly appointments compared with completed dialysis sessions</p></div><span class="tag">Descriptive overview</span></div><div id="overviewChart" class="bar-chart"></div></article>
+      <article class="panel"><div class="panel-heading"><div><h3>Appointment Status</h3><p>Distribution of appointment outcomes</p></div></div><div class="donut-wrap"><div class="donut" id="statusDonut"><div><strong>240</strong><small>Total</small></div></div><div class="legend"><span><i class="dot green"></i>Completed <b>204</b></span><span><i class="dot amber"></i>Cancelled <b>24</b></span><span><i class="dot red"></i>Missed <b>12</b></span></div></div></article>
+    </section>
+    <section class="content-grid lower-grid">
+      <article class="panel"><div class="panel-heading"><div><h3>Machine Availability</h3><p>Current equipment status</p></div><a href="analytics.html">View analytics →</a></div><div class="machine-list"><div><span>Machine 01</span><b class="status available">Available</b></div><div><span>Machine 02</span><b class="status occupied">Occupied</b></div><div><span>Machine 03</span><b class="status available">Available</b></div><div><span>Machine 04</span><b class="status unavailable">Unavailable</b></div></div></article>
+      <article class="panel"><div class="panel-heading"><div><h3>Analytics Explorer</h3><p>Explore analytics categories and generate reports</p></div></div><div class="explorer-list"><a href="analytics.html?category=4.1"><span class="explorer-number">4.1</span><span><b>Appointment Trends</b><small>Monthly appointments and sessions</small></span><i>→</i></a><a href="analytics.html?category=4.2"><span class="explorer-number">4.2</span><span><b>Patient Demographics</b><small>Age, sex, and municipality</small></span><i>→</i></a><a href="analytics.html?category=4.3"><span class="explorer-number">4.3</span><span><b>Patient Attendance</b><small>Completed, cancelled, and missed</small></span><i>→</i></a><a href="analytics.html?category=4.4"><span class="explorer-number">4.4</span><span><b>Machine Utilization</b><small>Equipment usage and availability</small></span><i>→</i></a><a href="analytics.html?category=4.5"><span class="explorer-number">4.5</span><span><b>Schedules & Demand</b><small>Recurring schedules and slot demand</small></span><i>→</i></a></div></article>
+    </section>
+    <footer>Reliance Dialysis Center Inc. · Administrator Portal</footer>
+  </main>
+  <script src="js/admin.js"></script><script src="js/dashboard.js"></script>
+</body></html>
